@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI Solution Architect"
+  short_description: "Assess AI projects, delivery evidence, and sourcing"
+  default_prompt: "Use $ai-solution-architect to assess this project and recommend the next decision."
